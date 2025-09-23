@@ -15,19 +15,19 @@ function App() {
   const bal = <FaArrowCircleLeft/>
   const jobb =<FaArrowCircleRight/>
   const handleNext = () =>{
-        setCurrentIndex((prevIndex) => prevIndex === images - 1 ? 0 : prevIndex+1) 
+        setCurrentIndex((prevIndex) => prevIndex === images.length - 1 ? 0 : prevIndex+1) 
     }
         const handlePrev = () =>{
-        setCurrentIndex((prevIndex) => prevIndex === 0 ? images - 1 : prevIndex-1) 
+        setCurrentIndex((prevIndex) => prevIndex === 0 ? images.length - 1 : prevIndex-1) 
     }
   return (
       <div className='header'>
         <Header currentIndex={currentIndex + 1} total={images.length}/>
         <div className='valt'>
           <Controls  setCurrentIndex={setCurrentIndex} total={images.length} bal={bal} jobb={jobb}/>
-          <FaArrowCircleLeft onClick={handleNext} style={{fontSize:"2rem"}}/>
+          <FaArrowCircleLeft className='bal' onClick={handlePrev} style={{fontSize:"2rem"}}/>
           <Photo imageUrl={images[currentIndex].url}/>
-          <FaArrowCircleRight onClick={handlePrev} style={{fontSize:"2rem"}}/>
+          <FaArrowCircleRight className='jobb' onClick={handleNext} style={{fontSize:"2rem"}}/>
         </div>
       </div>
   )

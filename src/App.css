@@ -21,12 +21,27 @@ img{
     max-height: 500px;
     max-width: 400px;
     border-radius: 10px 50px 10px 50px;
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 .valt{
   max-width:700px;
   display: flex;
+  position: relative;
   justify-content: space-between;
   flex-wrap: wrap;
   align-items: center;
+}
+@media only screen and (max-width: 768px) {
+  .bal{
+    position: absolute;
+    bottom: 0;
+    align-content: flex-end;
+    margin-bottom: 10px;
+  }
+  .jobb{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-bottom: 10px;
+  }
 }
